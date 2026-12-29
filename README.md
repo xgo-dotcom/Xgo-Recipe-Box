@@ -68,9 +68,9 @@ Earlier versions: re-tested after v1.3 (13 Dec 2026): 20/20 jsdom checks pass, 0
 - **v1.1 (13 Dec 2026)** — Guarded the `scrollIntoView()` call in the recipe detail view so opening a recipe no longer throws in environments where that method is unavailable; no other changes.
 - **v1.0 (13 Dec 2026)** — First release: 6 starter Aussie recipes, search, category filter, sort, detail view, favourites and shopping list, print view, local only.
 
-Suggested price if listed on Gumroad: US$19. Suggested GitHub repo (private, after approval): `Xgo-Recipe-Box`.
+Subscription: A$20/month. Suggested GitHub repo (private, after approval): `Xgo-Recipe-Box`.
 
-Do not upload anything to GitHub or Gumroad until Joel says so.
+Do not upload anything to GitHub or a payment checkout until Joel says so.
 
 ---
 © 2026 Joel Garland / Xgo — All rights reserved. Do not copy, redistribute or use commercially without permission.
@@ -92,3 +92,12 @@ Local upgrade to the Xgo new specifications; not published/pushed in this run. S
 - **How to use:** open `index.html` in a browser, use the left icon rail to jump between sections, and read the Help/limits note at the top. Run `node test.js` for the test suite.
 - **Guide/promo:** step-by-step guide (`guide.png`) and promo video (`promo.mp4`) are referenced where they exist in the GitHub package; they are not added locally in this run.
 - **Licence / permission rules:** All Rights Reserved © Joel Garland / Xgo (see `LICENSE`). Ask first / open an issue before coding, pull request only, at least 1 approval, and moelzy merges.
+
+## 👑 Subscribe — A$20/month (Stripe or PayPal, subscription only)
+
+- **Subscribe with Stripe — A$20/month:** live now — [subscribe safely on Stripe](https://buy.stripe.com/7sY14nbvdgUp8IebJM33W00) (pay only on Stripe checkout).
+- **Subscribe with PayPal — A$20/month:** checkout being set up by the owner (not live yet, no payment taken here).
+- Subscription only — no one-off purchase. Software package + app included; cancel any time with Stripe (or PayPal once live).
+- Pay only on Stripe or PayPal checkout — never by bank transfer, gift card or code. No card details are entered in this app.
+- PayPal subscription checkout is still being set up by the owner; the Stripe link above is the live checkout. Owner bank/tax setup stays inside Stripe/PayPal only — never in chat or this repo.
+
